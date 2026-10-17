@@ -83,7 +83,7 @@ export function CinematicHero() {
                 as="h1"
                 immediate
                 delay={0.5}
-                className="display max-w-[14ch] text-[clamp(2.6rem,min(8.4vw,13.5vh),8.25rem)]"
+                className="display max-w-[14ch] text-[clamp(2.4rem,min(8.4vw,12vh),8.25rem)]"
                 lines={["Some places", <em key="s">stay with you.</em>]}
               />
               <div className="mt-8 flex flex-col gap-8 md:mt-10 md:flex-row md:items-end md:justify-between">
