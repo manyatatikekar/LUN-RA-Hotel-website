@@ -1,9 +1,15 @@
 import type { NextConfig } from "next";
 
+// GitHub Pages serves the site from /<repo>/, so the static export needs a basePath.
+const isPages = process.env.GITHUB_PAGES === "true";
+const basePath = isPages ? "/LUN-RA-Hotel-website" : "";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: !isPages,
+  partialPrefetching: !isPages,
+  ...(isPages && { output: "export", basePath, assetPrefix: basePath }),
+  images: { unoptimized: isPages },
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   turbopack: {
     rules: {
       "*.css": {
