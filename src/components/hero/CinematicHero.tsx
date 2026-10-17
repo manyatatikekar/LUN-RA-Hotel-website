@@ -77,13 +77,13 @@ export function CinematicHero() {
             }}
           />
           <div className="cine__copy absolute inset-x-0 bottom-0 z-10" data-copy>
-            <div className="wrap pb-[clamp(3rem,9vh,6rem)]">
-              <p className="eyebrow mb-6" data-fade>Lunéra · Hotel &amp; Residences</p>
+            <div className="wrap pb-[clamp(2.5rem,8vh,6rem)] pt-[calc(var(--nav-h)+1rem)]">
+              <p className="eyebrow mb-6 [@media(max-height:780px)]:hidden" data-fade>Lunéra · Hotel &amp; Residences</p>
               <TextReveal
                 as="h1"
                 immediate
                 delay={0.5}
-                className="display h-xl max-w-[14ch]"
+                className="display max-w-[14ch] text-[clamp(2.6rem,min(8.4vw,13.5vh),8.25rem)]"
                 lines={["Some places", <em key="s">stay with you.</em>]}
               />
               <div className="mt-8 flex flex-col gap-8 md:mt-10 md:flex-row md:items-end md:justify-between">
