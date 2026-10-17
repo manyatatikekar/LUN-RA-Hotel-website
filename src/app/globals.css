@@ -338,7 +338,6 @@ body {
   pointer-events: none;
 }
 .cine__copy {
-  position: relative;
   z-index: 3;
 }
 
